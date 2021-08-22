@@ -6,10 +6,10 @@ This is still a work in progress but hopefully will you be able to have some of 
 * How to set up and use the pack
 ### Movement on the World (MoW)
 * General Philosophy
-** What is the point?
-** Why do you use MoW pack? 
-** Features of the MoW pack
-** Credits
+  * What is the point?
+  * Why do you use MoW pack? 
+  * Features of the MoW pack
+  * Credits
 * Legend
-* Intended map order
+* Intended Map Order
 * Detailed roadmaps on official Wiki
