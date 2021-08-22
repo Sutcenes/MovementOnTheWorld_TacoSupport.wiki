@@ -1,6 +1,6 @@
 * General
-  * Here
-  * How to set up and use the pack
+  * [Home](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki)
+  * [How to set up and use the pack](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/How-to-set-up-and-use-the-pack)
 * Movement on the World (MoW)
   * General Philosophy
   * Legend
