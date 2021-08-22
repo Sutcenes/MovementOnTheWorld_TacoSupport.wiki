@@ -6,9 +6,10 @@ This is still a work in progress but hopefully will you be able to have some of 
 * How to set up and use the pack
 ### Movement on the World (MoW)
 * General Philosophy
-  * What is the point?
-  * Why do you use MoW pack? 
-  * Features of the MoW pack
+  * What is the point of this pack?
+  * Why do you use MoW pack?
+  * Why might one require such a guide as exploration seems to be more about freedom than following directions?
+  * For whom is it ?
   * Credits
 * Legend
 * Intended Map Order
