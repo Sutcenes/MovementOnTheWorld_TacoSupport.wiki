@@ -11,9 +11,9 @@ This is still a work in progress but hopefully will you be able to have some of 
   * [Why might one require such a guide as exploration seems to be more about freedom than following directions?](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/General-Philosophy#why-might-one-require-such-a-guide-as-exploration-seems-to-be-more-about-freedom-than-following-directions)
   * [Original target player](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/General-Philosophy#for-whom-is-it-)
   * [Credits](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/General-Philosophy#credit)
-* The MoW Game Modes
+* [The MoW Game Modes](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/The-MoW-Game-Modes)
   * Exploration Experience
   * Lore Experience
-  * [The MoW Challenge](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/The-MoW-Game-Modes)
+  * [The MoW Challenge](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/The-MoW-Game-Modes#the-mow-challenge)
 * Marker's Legends
 * Detailed roadmaps on official Wiki (one day)
