@@ -6,7 +6,7 @@ The first time visitor of a map is the main audience for the map from lvl 25 onw
 # Lore Experience
 # The MoW Challenge
 ## The Lonely Quaggan Challenge
-- Quaggan shall starts with one anger state, and shall stack anger each time Quaggan completes a zone, reaching the last marker there;
+- Quaggan shall starts with one anger state, and shall stack an additional anger each time Quaggan reaches the last marker on a zone;
 - Quaggan shalls lose an anger stack each time they die, they shall restart once they have zero anger remaining;
 - Quaggan shall complete zones by following the MoW markers, they can only freely flow in already unveiled areas;
 - Quaggan shall not stay on a zone which max level they exceed;
