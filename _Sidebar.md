@@ -9,7 +9,7 @@
   * Detailed roadmaps on official Wiki
 
 ***
-# French Wiki
+# Wiki Français
 * Général
   * [Accueil](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki)
   * [Comment installer et utiliser le pack](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/How-to-set-up-and-use-the-pack)
