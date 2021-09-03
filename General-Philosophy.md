@@ -18,7 +18,7 @@ Every roadmap is tested with a character who starts map exploration at the lower
 
 Note that completing these map tours while starting at the lowest level on the map is difficult. If you do not stop in the middle of the tour to do your personnal story quest, the amount of experience you will gain will be a bit short and the higher level areas of the map will undoubtedbly be challenging. That way, it might be quite interesting for seasonned players trying to do a permadeath challenge for instance.
 
-# Credit 
+# Credits
 
 The creator of TacO without whom all this would not even be remotely possible:
 * BoyC.2653
