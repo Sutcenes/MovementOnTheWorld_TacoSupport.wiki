@@ -21,20 +21,15 @@ Note that completing these map tours while starting at the lowest level on the m
 # Credit 
 
 The creator of TacO without whom all this would not even be remotely possible:
-
-BoyC.2653
+*BoyC.2653
 
 Assets from:
-
-ArenaNet
+*ArenaNet
 
 The dedicated team of translators that dedicate their time to make this pack avaible in French:
-
-KsDruido 
-
-Matarael
+*KsDruido 
+*Matarael
 
 
 The author of the Teh pack that helps me think of my work as just a drop in an ocean:
-
-xTeh.7146 | null#7146
+*xTeh.7146 | null#7146
