@@ -26,5 +26,9 @@ BoyC.2653
 Assets from:
 ArenaNet
 
+The dedicated team of translators that dedicate their time to make this pack avaible in French:
+KsDruido 
+Matarael
+
 The author of the Teh pack that helps me think of my work as just a drop in an ocean:
 xTeh.7146 | null#7146
