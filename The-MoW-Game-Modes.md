@@ -5,7 +5,7 @@ This was the orinal purpose of the pack and it will remain at its heart, that's 
 The first time visitor of a map is the main audience for the map from lvl 25 onwards. The MoW keeps providing the same-ish experience on higher level maps. You will discover the events and you will be told where to go and what to do. As it is expected that the player familiarized with the functionning of the pack, markers are also more sparsed and sometimes harder to find. Many jumping puzzles and mini-dunjeons become part of a hidden track of markers. The player will only receive hints about the existence of a jumping puzzle if he explores some specific location of the map. Players are often invited to do optional challenges guiding to the hints.
 # Lore Experience
 # The MoW Challenge
-## The Lonely Quaggan Challenge
+## The Lonely Quaggan Challenge (Solo - Easy)
 - Quaggan shall starts with one anger state, and shall stack an additional anger each time Quaggan reaches the last marker on a zone;
 - Quaggan shall lose an anger level each time they die, they shall restart once they have zero anger remaining;
 - Quaggan shall complete zones by following the MoW markers, they can only freely flow in already unveiled areas;
@@ -15,7 +15,7 @@ The first time visitor of a map is the main audience for the map from lvl 25 onw
 - Quaggan shall be involved in killing at least one champion (or higher) foe on each zone;
 - If events indicated by markers are active, Quaggan shall take part;
 - Quaggan can only find allies foooing on "/say" or "/map";
-## The Group of Skritts Challenge
+## The Group of Skritts Challenge (Group - Easy)
 - No one sell things to Skritts, they shall gather their equipment themselves. Skritts of the group can share their shinies at will;
 - Skritts shall live until all Skritts are dead: resurrecting their allies is authorized, only once the whole skritt group is dead the challenge is over;
 - After a resurection, Skritt shall lose all their shinies (suppress all equipment);
@@ -23,8 +23,23 @@ The first time visitor of a map is the main audience for the map from lvl 25 onw
 - If one Skritt still can not be revived by the group (, said Skritt shall restart its adventure following lonely Quaggan rules until they reach the level of other Skritts;
 - Skritts shall complete zones by following the MoW markers, they can only freely flow in already unveiled areas;
 - Skritts shall not stay on a zone which max level they exceed;
-- Skritts shall Skritts shall not use mounts, gliders or skiffs;
+- Skritts shall not use mounts, gliders or skiffs;
 - Skritts shall be involved in killing at least one champion (or higher) for on each zone;
 - Skritts can only gather help using "/say" (they can however split to previously obtained waypoints to "/say" they need help);
-## The Relentless Largos Challenge
-## The Group of Kodans Challenge
+## The Relentless Largos Challenge (Solo - Hard?)
+- You shall restart once you die;
+- You shall complete zones by following the MoW markers, you can only freely flow in already unveiled areas;
+- You shall not stay on a zone which max level you exceed;
+- You shall only use rare or lower tier equipment;
+- You shall not use a mount, a glider or a skiff;
+- You shall be involved in killing at least one champion (or higher) foe on each zone;
+- If events indicated by markers are active, you shall take part;
+- You can only find allies on "/say" or "/map";
+## The Group of Kodans Challenge (Group - Hard?)
+- You shall only use white equipment;
+- When a member of the team is dead, he shall restart from the beginning;
+- You shall complete zones by following the MoW markers, you can only freely flow in already unveiled areas;
+- You shall not stay on a zone which max level you exceed;
+- You shall not use mounts, gliders or skiffs;
+- You shall be involved in killing at least one champion (or higher) for on each zone;
+- You can only gather help using "/say" (they can however split to previously obtained waypoints to "/say" they need help);
