@@ -37,7 +37,7 @@ The first time visitor of a map is the main audience for the map from lvl 25 onw
 - You can only find allies on "/say" or "/map";
 ## The Kodans' Equilibrium Challenge (Group - Hard?)
 - No redondant profession in the group;
-- No redondant weapon set in the group (one using sword/focus and another sword/dagger is okay);
+- No redondant weapon set in the group, except for underwater content (one using sword/focus and another sword/dagger is okay);
 - You shall only use rare of lower tier equipment;
 - When a member of the team is dead, he shall restart from the beginning;
 - You shall complete zones by following the MoW markers, you can only freely flow in already unveiled areas;
