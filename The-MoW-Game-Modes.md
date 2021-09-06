@@ -35,8 +35,10 @@ The first time visitor of a map is the main audience for the map from lvl 25 onw
 - You shall be involved in killing at least one champion (or higher) foe on each zone;
 - If events indicated by markers are active, you shall take part;
 - You can only find allies on "/say" or "/map";
-## The Group of Kodans Challenge (Group - Hard?)
-- You shall only use white equipment;
+## The Kodans' Equilibrium Challenge (Group - Hard?)
+- No redondant profession in the group;
+- No redondant weapon set in the group (one using sword/focus and another sword/dagger is okay);
+- You shall only use rare of lower tier equipment;
 - When a member of the team is dead, he shall restart from the beginning;
 - You shall complete zones by following the MoW markers, you can only freely flow in already unveiled areas;
 - You shall not stay on a zone which max level you exceed;
