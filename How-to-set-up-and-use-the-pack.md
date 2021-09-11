@@ -6,7 +6,7 @@ Installing and using a .taco pack is really easy, quick and simple. Just do as d
 **NOTE:** If you have OneDrive configured to sync your documents folder, our addons folder will actually be located at `%onedrive%\Documents\Guild Wars 2\addons\blishhud\`
 # TacO and MoW installation
 1. Intall GW2 TacO from [www.gw2taco.com](www.gw2taco.com)
-2. Download the last version of `MoW.taco`
+2. Download the last version of `MoW_TacO.taco`
 3. Put the `MoW_TacO.taco` file in your `TacO/POIs` folder
 # Using the MoW pack
 1. Just log into GW2 and run `GW2TacO.exe` or `Blish HUD.exe`.
