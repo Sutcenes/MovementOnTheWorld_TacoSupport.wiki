@@ -49,6 +49,6 @@ The first time visitor of a map is the main audience for the map from lvl 25 onw
 The Elder Dragons of Tyria challenge you to slaught every Champions on Core Tyria without dying:
 - Start in the Plains of Ashford at lvl 2
 - Follow the Champion Markers (MoW - Challenge - Champions (Location and List)), you can kill champions on a map in any order, but you should do the maps in the order indicated by those markers;
-- Kill all indicated champions!;
+- Kill all indicated champions, no help from friends nor '/map'!;
 - This is permadeath of course;
 - You can equip whatever you want to, but without trading with your other characters;
