@@ -4,7 +4,7 @@ This was the orinal purpose of the pack and it will remain at its heart, that's 
 ## The first time visitor of a map
 The first time visitor of a map is the main audience for the map from lvl 25 onwards. The MoW keeps providing the same-ish experience on higher level maps. You will discover the events and you will be told where to go and what to do. As it is expected that the player familiarized with the functionning of the pack, markers are also more sparsed and sometimes harder to find. Many jumping puzzles and mini-dunjeons become part of a hidden track of markers. The player will only receive hints about the existence of a jumping puzzle if he explores some specific location of the map. Players are often invited to do optional challenges guiding to the hints.
 # Lore Experience
-# The MoW Challenge
+# The MoW Challenges
 ## The Lonely Quaggan Challenge (Solo - Easy)
 - Quaggan shall starts with one anger state, and shall stack an additional anger each time Quaggan reaches the last marker on a zone;
 - Quaggan shall lose an anger level each time they die, they shall restart once they have zero anger remaining;
@@ -45,3 +45,9 @@ The first time visitor of a map is the main audience for the map from lvl 25 onw
 - You shall not use mounts, gliders or skiffs;
 - You shall be involved in killing at least one champion (or higher) for on each zone;
 - You can only gather help using "/say" (they can however split to previously obtained waypoints to "/say" they need help);
+## The Champion of Tyria Challenge (Hard)
+The Elder Dragons of Tyria challenge you to slaught every Champions on Core Tyria without dying:
+- Start in the Plains of Ashford at lvl 2
+- Follow the Champion Markers (MoW - Challenge - Champions (Location and List)), you can kill champions on a map in any order, but you should do the maps in the order indicated by those markers;
+- This is permadeath of course;
+- You can equip whatever you want to, but without trading with your other characters;
