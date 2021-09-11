@@ -52,3 +52,10 @@ The Elder Dragons of Tyria challenge you to slaught every Champions on Core Tyri
 - Kill all indicated champions, no help from friends nor '/map'!;
 - This is permadeath of course;
 - You can equip whatever you want to, but without trading with your other characters;
+## The Champion Warband of Tyria Challenge (Group - Medium)
+The Elder Dragons of Tyria challenge you to slaught every Champions on Core Tyria without dying:
+- Start in the Plains of Ashford at lvl 2
+- Follow the Champion Markers (MoW - Challenge - Champions (Location and List)), you can kill champions on a map in any order, but you should do the maps in the order indicated by those markers;
+- Kill all indicated champions, no help from '/map'!;
+- This is permadeath of course;
+- You can equip whatever you want to, but without trading with your other characters;
