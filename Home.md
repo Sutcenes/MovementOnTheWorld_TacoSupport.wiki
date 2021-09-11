@@ -14,6 +14,6 @@ This is still a work in progress but hopefully will you be able to have some of 
 * [The MoW Game Modes](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/The-MoW-Game-Modes)
   * Exploration Experience
   * Lore Experience
-  * [The MoW Challenge](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/The-MoW-Game-Modes#the-mow-challenge)
+  * [The MoW Challenges](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/The-MoW-Game-Modes#the-mow-challenges)
 * Marker's Legends
 * Detailed roadmaps on official Wiki (one day)
