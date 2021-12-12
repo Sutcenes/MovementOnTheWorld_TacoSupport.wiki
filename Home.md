@@ -12,7 +12,7 @@ This is still a work in progress but hopefully will you be able to have some of 
   * [Original target player](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/General-Philosophy#for-whom-is-it-)
   * [Credits](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/General-Philosophy#credit)
 * [The MoW Game Modes](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/The-MoW-Game-Modes)
-  * Exploration Experience
-  * Lore Experience
+  * [Exploration Experience](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/The-MoW-Game-Modes#exploration-experience)
+  * [Lore Experience](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/The-MoW-Game-Modes#lore-experience)
   * [The MoW Challenges](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/The-MoW-Game-Modes#the-mow-challenges)
 * Marker's Legends
