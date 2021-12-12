@@ -6,7 +6,7 @@
   * [General Philosophy](https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/General-Philosophy)
   * [The MoW Game Modes] (https://github.com/Sutcenes/MovementOnTheWorld_TacoSupport/wiki/The-MoW-Game-Modes)
   * Marker's Legend
-  * Detailed roadmaps on official Wiki
+ 
 
 ***
 # Wiki Français
