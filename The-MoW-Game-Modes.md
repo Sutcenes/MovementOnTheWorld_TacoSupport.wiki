@@ -9,7 +9,7 @@ Along with the MoW++ pack, you will also be given a list of all the champions fo
 # Lore Experience
 Along with the MoW++ pack Lore become even more central in the MoW experience. Of course, and it is foundational, doing the events that the pack repertoriate and proposes you to complete is really important lore wise. Indeed, events and Meta events are often filled with Lore about an area. Moreover, the MoW++ offers a set of Historical Markers on maps that are reminders of GW1 history or give further insights into pieces of Lore. For instance, MoW++ provides some translation of Krytan scriptures.
 # The MoW Challenges
-Permadeath Challenges are trends that come and go. With the MoW you can easily start a permadeath journey alone or in a team by following the paths and defeating the foes and events that Markers lead you towards. Below is a set of possible rules you can follow for a permadeath challenge. Adapt and modify according to your needs! :D
+Permadeath Challenges are trends that come and go. With the MoW you can easily start a permadeath journey alone or with a team of friends by following the paths and defeating foes and events that Markers lead you towards. Below is a set of possible rules you can follow for a permadeath challenge. Adapt and modify according to your needs! :D
 ## The Lonely Quaggan Challenge (Solo - Easy)
 - Quaggan shall starts with one anger state, and shall stack an additional anger each time Quaggan reaches the last marker on a zone;
 - Quaggan shall lose an anger level each time they die, they shall restart once they have zero anger remaining;
