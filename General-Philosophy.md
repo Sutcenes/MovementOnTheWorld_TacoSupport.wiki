@@ -2,7 +2,7 @@
 
 When I look at what new players ask when they first walk into the world of Tyria, all I see are questions about what they should do and in what order. Answers to these questions may vary but they usually boil down to "do the hearts", "look for vistas and point of interests" or "do whatever you like, everything is rewarding in this game". While actually true, these answers might not help new players to truly enjoy the game. This pack provides my answer for the beginner's question: do exploration along with events. Pretty straigthforward.
 
-This pack takes the form of an orienteering race where each marker is an indice to find the next one until you have fully visited the map. Hopefully the player if guided on the map as intended while still having some fun exploring and discovering things on its own. 
+This pack takes the form of an orienteering race where each marker is an indice to find the next one until you have fully visited the map. Hopefully the player is being guided on the map as intended while still having some fun exploring and discovering things on its own. 
 
 # Why do you use MoW pack?
 
