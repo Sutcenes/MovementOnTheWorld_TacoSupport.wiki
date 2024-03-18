@@ -16,20 +16,17 @@ Let me remark that these roadmaps rely on the occurence on dynamics and meta eve
 
 Every roadmap is tested with a character who starts map exploration at the lower level of the map. For instance, let us take Kessex Hills, the roadmap have been tested with a character that was lvl 15 at the beginning of the exploration. In that way I hope to offer a viable experience for new players that provide them with both time to learn their professions and some challenging opponents.
 
-Note that completing these map tours while starting at the lowest level on the map is difficult. If you do not stop in the middle of the tour to do your personnal story quest, the amount of experience you will gain will be a bit short and the higher level areas of the map will undoubtedbly be challenging. That way, it might be quite interesting for seasonned players trying to do a permadeath challenge for instance.
+Note that completing these map tours while starting at the lowest level on the map can be difficult. If you do not stop in the middle of the tour to do your personal story quest, the amount of experience you will gain will be a bit short and the higher level areas of the map will undoubtedly be challenging [this was previously true, but should not be an issue anymore since levelling has been greatly simplified]. That way, it might be quite interesting for seasoned players trying to do a permadeath challenge for instance.
 
 # Credits
+The creator and maintainer of Blish-HUD
+* TODO INSERT NAME HERE
 
 The creator of TacO without whom all this would not even be remotely possible:
 * BoyC.2653
 
 Assets from:
 * ArenaNet
-
-The dedicated team of translators that dedicate their time to make this pack avaible in French:
-* KsDruido 
-* Matarael
-
 
 The author of the Teh pack that helps me think of my work as just a drop in an ocean:
 * xTeh.7146 | null#7146
